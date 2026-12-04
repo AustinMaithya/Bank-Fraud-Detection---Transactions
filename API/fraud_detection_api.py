@@ -22,8 +22,8 @@ with open ("model/Fraud_Detection.pkl", "rb") as f:
 
 class FraudInput(BaseModel):
     age: int
-    transaction_amount: int
-    account_balance: int
+    transaction_amount: float
+    account_balance: float
     gender: str
     state: str
     city: str
@@ -66,4 +66,4 @@ def predict_fraud(data: FraudInput):
 
 
 if __name__ == "__main__":
-    uvicorn.run("fraud_detection_api:app", host="0.0.0.0", port=8000)
+    uvicorn.run("fraud_detection_api:app")
