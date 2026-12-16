@@ -1,11 +1,11 @@
-from model_training_and_testing import model_train,get_models
-from data_cleaning import clean_data
-from data_ingestion import ingest_data
+from train import model_train,get_models
+from cleaning import clean_data
+from ingest import ingest_data
 from sklearn.metrics import precision_score, recall_score,f1_score,classification_report,confusion_matrix,roc_auc_score
 from sklearn.model_selection import cross_val_score
-from data_preprocessing import preprocess_data,split_data
+from preprocess import preprocess_data,split_data
 from sklearn.pipeline import Pipeline
-from model_training_and_testing import model_train
+from train import model_train
 from sklearn.model_selection import StratifiedKFold
 import pandas as pd
 
